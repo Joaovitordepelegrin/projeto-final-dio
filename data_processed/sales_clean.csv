@@ -1,0 +1,230 @@
+pedido_id;data;cliente_id;produto;categoria;quantidade;preco_unitario;cidade;status;receita;mes
+PED-0085;2025-01-01;CLI-063;Cadeira Ergonômica;Móveis;3;1299,0;Porto Alegre;pendente;3897,0;2025-01
+PED-0078;2025-01-02;CLI-019;Air Fryer 5L;Casa;1;499,0;Rio de Janeiro;cancelado;499,0;2025-01
+PED-0078;2025-01-02;CLI-019;Luminária LED;Casa;3;129,9;Rio de Janeiro;cancelado;389,7;2025-01
+PED-0094;2025-01-02;CLI-039;Smartwatch Fit;Esportes;2;599,0;São Paulo;concluido;1198,0;2025-01
+PED-0177;2025-01-02;CLI-004;Mesa Escritório;Móveis;4;849,9;Florianópolis;cancelado;3399,6;2025-01
+PED-0004;2025-01-03;CLI-044;Monitor 27 4K;Eletrônicos;4;1899,0;Belo Horizonte;concluido;7596,0;2025-01
+PED-0119;2025-01-03;CLI-061;Tênis Corrida;Esportes;2;359,9;São Paulo;concluido;719,8;2025-01
+PED-0113;2025-01-05;CLI-034;Luminária LED;Casa;1;129,9;Curitiba;concluido;129,9;2025-01
+PED-0113;2025-01-05;CLI-034;Livro IA Aplicada;Livros;3;94,5;Curitiba;concluido;283,5;2025-01
+PED-0165;2025-01-05;CLI-021;Fone Bluetooth;Eletrônicos;1;279,0;Salvador;pendente;279,0;2025-01
+PED-0073;2025-01-08;CLI-039;Luminária LED;Casa;4;129,9;Florianópolis;concluido;519,6;2025-01
+PED-0080;2025-01-08;CLI-004;Cafeteira Elétrica;Casa;1;249,5;Porto Alegre;cancelado;249,5;2025-01
+PED-0080;2025-01-08;CLI-004;Air Fryer 5L;Casa;2;499,0;Porto Alegre;cancelado;998,0;2025-01
+PED-0086;2025-01-08;CLI-053;Luminária LED;Casa;3;129,9;São Paulo;concluido;389,7;2025-01
+PED-0086;2025-01-08;CLI-053;Fone Bluetooth;Eletrônicos;3;279,0;São Paulo;concluido;837,0;2025-01
+PED-0127;2025-01-08;CLI-040;Air Fryer 5L;Casa;2;499,0;Porto Alegre;concluido;998,0;2025-01
+PED-0013;2025-01-10;CLI-044;Cafeteira Elétrica;Casa;2;249,5;Curitiba;concluido;499,0;2025-01
+PED-0013;2025-01-10;CLI-044;Livro IA Aplicada;Livros;1;94,5;Curitiba;concluido;94,5;2025-01
+PED-0148;2025-01-10;CLI-067;Fone Bluetooth;Eletrônicos;4;279,0;São Paulo;concluido;1116,0;2025-01
+PED-0162;2025-01-14;CLI-055;Mouse Sem Fio;Eletrônicos;1;149,9;São Paulo;cancelado;149,9;2025-01
+PED-0048;2025-01-15;CLI-032;Garrafa Térmica;Casa;4;89,9;Curitiba;cancelado;359,6;2025-01
+PED-0097;2025-01-15;CLI-021;Smartwatch Fit;Esportes;3;599,0;Porto Alegre;concluido;1797,0;2025-01
+PED-0103;2025-01-15;CLI-044;Mochila Viagem;Esportes;3;219,0;São Paulo;pendente;657,0;2025-01
+PED-0103;2025-01-15;CLI-044;Smartwatch Fit;Esportes;4;599,0;São Paulo;pendente;2396,0;2025-01
+PED-0091;2025-01-17;CLI-057;Fone Bluetooth;Eletrônicos;1;279,0;São Paulo;pendente;279,0;2025-01
+PED-0005;2025-01-18;CLI-049;Air Fryer 5L;Casa;1;499,0;Salvador;cancelado;499,0;2025-01
+PED-0005;2025-01-18;CLI-049;Tênis Corrida;Esportes;2;359,9;Salvador;cancelado;719,8;2025-01
+PED-0029;2025-01-18;CLI-013;Livro Python Dados;Livros;2;79,9;Rio de Janeiro;concluido;159,8;2025-01
+PED-0029;2025-01-18;CLI-013;Teclado Mecânico;Eletrônicos;2;389,5;Rio de Janeiro;concluido;779,0;2025-01
+PED-0121;2025-01-19;CLI-046;Mouse Sem Fio;Eletrônicos;3;149,9;São Paulo;cancelado;449,7;2025-01
+PED-0105;2025-01-20;CLI-061;Luminária LED;Casa;1;129,9;Curitiba;concluido;129,9;2025-01
+PED-0105;2025-01-20;CLI-061;Garrafa Térmica;Casa;4;89,9;Curitiba;concluido;359,6;2025-01
+PED-0023;2025-01-21;CLI-013;Teclado Mecânico;Eletrônicos;2;389,5;São Paulo;concluido;779,0;2025-01
+PED-0023;2025-01-21;CLI-013;Luminária LED;Casa;4;129,9;São Paulo;concluido;519,6;2025-01
+PED-0055;2025-01-21;CLI-004;Mochila Viagem;Esportes;3;219,0;Curitiba;concluido;657,0;2025-01
+PED-0142;2025-01-21;CLI-068;Air Fryer 5L;Casa;2;499,0;Curitiba;concluido;998,0;2025-01
+PED-0112;2025-01-22;CLI-023;Luminária LED;Casa;3;129,9;São Paulo;concluido;389,7;2025-01
+PED-0001;2025-01-24;CLI-015;Teclado Mecânico;Eletrônicos;4;389,5;Rio de Janeiro;concluido;1558,0;2025-01
+PED-0001;2025-01-24;CLI-015;Air Fryer 5L;Casa;1;499,0;Rio de Janeiro;concluido;499,0;2025-01
+PED-0124;2025-01-24;CLI-004;Cadeira Ergonômica;Móveis;3;1299,0;Belo Horizonte;concluido;3897,0;2025-01
+PED-0003;2025-01-25;CLI-036;Fone Bluetooth;Eletrônicos;2;279,0;Recife;concluido;558,0;2025-01
+PED-0122;2025-01-25;CLI-048;Notebook Pro 14;Eletrônicos;3;4899,9;Rio de Janeiro;pendente;14699,7;2025-01
+PED-0117;2025-01-26;CLI-056;Livro IA Aplicada;Livros;4;94,5;Salvador;cancelado;378,0;2025-01
+PED-0117;2025-01-26;CLI-056;Mesa Escritório;Móveis;4;849,9;Salvador;cancelado;3399,6;2025-01
+PED-0045;2025-01-27;CLI-043;Mesa Escritório;Móveis;2;849,9;Rio de Janeiro;cancelado;1699,8;2025-01
+PED-0072;2025-01-27;CLI-062;Monitor 27 4K;Eletrônicos;2;1899,0;Curitiba;concluido;3798,0;2025-01
+PED-0099;2025-01-27;CLI-038;Monitor 27 4K;Eletrônicos;4;1899,0;Rio de Janeiro;concluido;7596,0;2025-01
+PED-0006;2025-01-28;CLI-038;Tênis Corrida;Esportes;2;359,9;São Paulo;concluido;719,8;2025-01
+PED-0026;2025-01-28;CLI-066;Luminária LED;Casa;4;129,9;Porto Alegre;concluido;519,6;2025-01
+PED-0061;2025-01-28;CLI-044;Tênis Corrida;Esportes;4;359,9;Curitiba;concluido;1439,6;2025-01
+PED-0038;2025-02-01;CLI-030;Teclado Mecânico;Eletrônicos;3;389,5;Belo Horizonte;concluido;1168,5;2025-02
+PED-0015;2025-02-02;CLI-040;Livro IA Aplicada;Livros;1;94,5;Porto Alegre;concluido;94,5;2025-02
+PED-0025;2025-02-02;CLI-038;Monitor 27 4K;Eletrônicos;4;1899,0;Curitiba;concluido;7596,0;2025-02
+PED-0025;2025-02-02;CLI-038;Notebook Pro 14;Eletrônicos;2;4899,9;Curitiba;concluido;9799,8;2025-02
+PED-0159;2025-02-02;CLI-006;Livro IA Aplicada;Livros;3;94,5;Rio de Janeiro;cancelado;283,5;2025-02
+PED-0065;2025-02-03;CLI-067;Luminária LED;Casa;4;129,9;Belo Horizonte;concluido;519,6;2025-02
+PED-0068;2025-02-04;CLI-033;Cadeira Ergonômica;Móveis;2;1299,0;Belo Horizonte;concluido;2598,0;2025-02
+PED-0068;2025-02-04;CLI-033;Mouse Sem Fio;Eletrônicos;3;149,9;Belo Horizonte;concluido;449,7;2025-02
+PED-0051;2025-02-05;CLI-011;Teclado Mecânico;Eletrônicos;4;389,5;Recife;concluido;1558,0;2025-02
+PED-0010;2025-02-09;CLI-059;Smartwatch Fit;Esportes;4;599,0;Recife;cancelado;2396,0;2025-02
+PED-0028;2025-02-09;CLI-041;Garrafa Térmica;Casa;1;89,9;Salvador;cancelado;89,9;2025-02
+PED-0116;2025-02-09;CLI-009;Mochila Viagem;Esportes;3;219,0;Porto Alegre;cancelado;657,0;2025-02
+PED-0146;2025-02-12;CLI-061;Air Fryer 5L;Casa;4;499,0;Porto Alegre;concluido;1996,0;2025-02
+PED-0024;2025-02-13;CLI-008;Livro Python Dados;Livros;4;79,9;Belo Horizonte;concluido;319,6;2025-02
+PED-0024;2025-02-13;CLI-008;Fone Bluetooth;Eletrônicos;4;279,0;Belo Horizonte;concluido;1116,0;2025-02
+PED-0098;2025-02-13;CLI-039;Tênis Corrida;Esportes;3;359,9;São Paulo;concluido;1079,7;2025-02
+PED-0153;2025-02-14;CLI-007;Livro IA Aplicada;Livros;1;94,5;Porto Alegre;concluido;94,5;2025-02
+PED-0174;2025-02-14;CLI-024;Air Fryer 5L;Casa;2;499,0;São Paulo;concluido;998,0;2025-02
+PED-0096;2025-02-15;CLI-019;Livro Python Dados;Livros;3;79,9;Curitiba;concluido;239,7;2025-02
+PED-0135;2025-02-15;CLI-041;Cafeteira Elétrica;Casa;1;249,5;Curitiba;cancelado;249,5;2025-02
+PED-0179;2025-02-15;CLI-008;Fone Bluetooth;Eletrônicos;3;279,0;Curitiba;concluido;837,0;2025-02
+PED-0152;2025-02-18;CLI-028;Air Fryer 5L;Casa;2;499,0;Porto Alegre;cancelado;998,0;2025-02
+PED-0100;2025-02-20;CLI-037;Cafeteira Elétrica;Casa;2;249,5;Rio de Janeiro;cancelado;499,0;2025-02
+PED-0141;2025-02-20;CLI-051;Garrafa Térmica;Casa;2;89,9;São Paulo;concluido;179,8;2025-02
+PED-0047;2025-02-21;CLI-032;Smartwatch Fit;Esportes;2;599,0;Florianópolis;pendente;1198,0;2025-02
+PED-0047;2025-02-21;CLI-032;Mouse Sem Fio;Eletrônicos;4;149,9;Florianópolis;pendente;599,6;2025-02
+PED-0057;2025-02-21;CLI-045;Mouse Sem Fio;Eletrônicos;2;149,9;Salvador;concluido;299,8;2025-02
+PED-0057;2025-02-21;CLI-045;Luminária LED;Casa;1;129,9;Salvador;concluido;129,9;2025-02
+PED-0016;2025-02-22;CLI-017;Smartwatch Fit;Esportes;2;599,0;Curitiba;concluido;1198,0;2025-02
+PED-0062;2025-02-24;CLI-056;Livro IA Aplicada;Livros;4;94,5;Salvador;concluido;378,0;2025-02
+PED-0036;2025-02-26;CLI-031;Garrafa Térmica;Casa;4;89,9;Belo Horizonte;concluido;359,6;2025-02
+PED-0131;2025-02-26;CLI-042;Teclado Mecânico;Eletrônicos;1;389,5;Curitiba;pendente;389,5;2025-02
+PED-0131;2025-02-26;CLI-042;Mesa Escritório;Móveis;4;849,9;Curitiba;pendente;3399,6;2025-02
+PED-0147;2025-02-27;CLI-054;Monitor 27 4K;Eletrônicos;4;1899,0;Porto Alegre;concluido;7596,0;2025-02
+PED-0147;2025-02-27;CLI-054;Garrafa Térmica;Casa;1;89,9;Porto Alegre;concluido;89,9;2025-02
+PED-0018;2025-03-01;CLI-009;Teclado Mecânico;Eletrônicos;1;389,5;Rio de Janeiro;cancelado;389,5;2025-03
+PED-0070;2025-03-02;CLI-017;Fone Bluetooth;Eletrônicos;4;279,0;Curitiba;concluido;1116,0;2025-03
+PED-0108;2025-03-02;CLI-053;Luminária LED;Casa;3;129,9;Rio de Janeiro;concluido;389,7;2025-03
+PED-0019;2025-03-03;CLI-005;Fone Bluetooth;Eletrônicos;4;279,0;Rio de Janeiro;cancelado;1116,0;2025-03
+PED-0037;2025-03-06;CLI-032;Mouse Sem Fio;Eletrônicos;4;149,9;São Paulo;concluido;599,6;2025-03
+PED-0037;2025-03-06;CLI-032;Livro IA Aplicada;Livros;2;94,5;São Paulo;concluido;189,0;2025-03
+PED-0064;2025-03-06;CLI-064;Cafeteira Elétrica;Casa;3;249,5;Belo Horizonte;pendente;748,5;2025-03
+PED-0081;2025-03-06;CLI-057;Teclado Mecânico;Eletrônicos;3;389,5;Belo Horizonte;cancelado;1168,5;2025-03
+PED-0081;2025-03-06;CLI-057;Luminária LED;Casa;3;129,9;Belo Horizonte;cancelado;389,7;2025-03
+PED-0035;2025-03-07;CLI-006;Smartwatch Fit;Esportes;2;599,0;Salvador;concluido;1198,0;2025-03
+PED-0150;2025-03-08;CLI-011;Fone Bluetooth;Eletrônicos;2;279,0;São Paulo;pendente;558,0;2025-03
+PED-0140;2025-03-09;CLI-050;Garrafa Térmica;Casa;2;89,9;Salvador;cancelado;179,8;2025-03
+PED-0140;2025-03-09;CLI-050;Monitor 27 4K;Eletrônicos;3;1899,0;Salvador;cancelado;5697,0;2025-03
+PED-0128;2025-03-11;CLI-033;Fone Bluetooth;Eletrônicos;4;279,0;Curitiba;pendente;1116,0;2025-03
+PED-0139;2025-03-12;CLI-021;Monitor 27 4K;Eletrônicos;3;1899,0;Belo Horizonte;concluido;5697,0;2025-03
+PED-0139;2025-03-12;CLI-021;Mochila Viagem;Esportes;1;219,0;Belo Horizonte;concluido;219,0;2025-03
+PED-0160;2025-03-12;CLI-025;Mouse Sem Fio;Eletrônicos;3;149,9;São Paulo;cancelado;449,7;2025-03
+PED-0042;2025-03-13;CLI-053;Mochila Viagem;Esportes;2;219,0;Curitiba;concluido;438,0;2025-03
+PED-0166;2025-03-13;CLI-047;Livro Python Dados;Livros;3;79,9;São Paulo;cancelado;239,7;2025-03
+PED-0041;2025-03-14;CLI-026;Mouse Sem Fio;Eletrônicos;3;149,9;Salvador;concluido;449,7;2025-03
+PED-0082;2025-03-14;CLI-021;Luminária LED;Casa;3;129,9;Rio de Janeiro;cancelado;389,7;2025-03
+PED-0082;2025-03-14;CLI-021;Monitor 27 4K;Eletrônicos;1;1899,0;Rio de Janeiro;cancelado;1899,0;2025-03
+PED-0136;2025-03-15;CLI-010;Garrafa Térmica;Casa;4;89,9;São Paulo;concluido;359,6;2025-03
+PED-0136;2025-03-15;CLI-010;Teclado Mecânico;Eletrônicos;1;389,5;São Paulo;concluido;389,5;2025-03
+PED-0163;2025-03-15;CLI-038;Tênis Corrida;Esportes;4;359,9;Belo Horizonte;concluido;1439,6;2025-03
+PED-0171;2025-03-17;CLI-023;Livro IA Aplicada;Livros;1;94,5;Rio de Janeiro;pendente;94,5;2025-03
+PED-0175;2025-03-17;CLI-029;Cafeteira Elétrica;Casa;2;249,5;São Paulo;concluido;499,0;2025-03
+PED-0130;2025-03-19;CLI-010;Air Fryer 5L;Casa;1;499,0;Belo Horizonte;pendente;499,0;2025-03
+PED-0092;2025-03-20;CLI-034;Mochila Viagem;Esportes;4;219,0;Salvador;concluido;876,0;2025-03
+PED-0092;2025-03-20;CLI-034;Cadeira Ergonômica;Móveis;1;1299,0;Salvador;concluido;1299,0;2025-03
+PED-0008;2025-03-21;CLI-049;Monitor 27 4K;Eletrônicos;2;1899,0;Rio de Janeiro;cancelado;3798,0;2025-03
+PED-0040;2025-03-24;CLI-056;Mouse Sem Fio;Eletrônicos;2;149,9;Belo Horizonte;cancelado;299,8;2025-03
+PED-0040;2025-03-24;CLI-056;Mesa Escritório;Móveis;4;849,9;Belo Horizonte;cancelado;3399,6;2025-03
+PED-0132;2025-03-24;CLI-051;Mouse Sem Fio;Eletrônicos;2;149,9;Belo Horizonte;pendente;299,8;2025-03
+PED-0133;2025-03-24;CLI-045;Fone Bluetooth;Eletrônicos;3;279,0;Salvador;concluido;837,0;2025-03
+PED-0056;2025-03-25;CLI-042;Fone Bluetooth;Eletrônicos;1;279,0;Rio de Janeiro;pendente;279,0;2025-03
+PED-0056;2025-03-25;CLI-042;Smartwatch Fit;Esportes;1;599,0;Rio de Janeiro;pendente;599,0;2025-03
+PED-0111;2025-03-25;CLI-030;Fone Bluetooth;Eletrônicos;2;279,0;Porto Alegre;concluido;558,0;2025-03
+PED-0077;2025-03-26;CLI-030;Mesa Escritório;Móveis;1;849,9;Porto Alegre;cancelado;849,9;2025-03
+PED-0077;2025-03-26;CLI-030;Livro IA Aplicada;Livros;2;94,5;Porto Alegre;cancelado;189,0;2025-03
+PED-0088;2025-03-26;CLI-054;Livro IA Aplicada;Livros;2;94,5;São Paulo;concluido;189,0;2025-03
+PED-0088;2025-03-26;CLI-054;Smartwatch Fit;Esportes;4;599,0;São Paulo;concluido;2396,0;2025-03
+PED-0101;2025-03-26;CLI-006;Livro Python Dados;Livros;4;79,9;Porto Alegre;concluido;319,6;2025-03
+PED-0101;2025-03-26;CLI-006;Teclado Mecânico;Eletrônicos;3;389,5;Porto Alegre;concluido;1168,5;2025-03
+PED-0063;2025-03-28;CLI-035;Mochila Viagem;Esportes;4;219,0;São Paulo;concluido;876,0;2025-03
+PED-0063;2025-03-28;CLI-035;Luminária LED;Casa;4;129,9;São Paulo;concluido;519,6;2025-03
+PED-0074;2025-03-28;CLI-057;Monitor 27 4K;Eletrônicos;1;1899,0;Belo Horizonte;concluido;1899,0;2025-03
+PED-0054;2025-04-01;CLI-056;Cadeira Ergonômica;Móveis;4;1299,0;Salvador;cancelado;5196,0;2025-04
+PED-0054;2025-04-01;CLI-056;Smartwatch Fit;Esportes;1;599,0;Salvador;cancelado;599,0;2025-04
+PED-0052;2025-04-02;CLI-060;Notebook Pro 14;Eletrônicos;4;4899,9;Belo Horizonte;concluido;19599,6;2025-04
+PED-0052;2025-04-02;CLI-060;Smartwatch Fit;Esportes;3;599,0;Belo Horizonte;concluido;1797,0;2025-04
+PED-0020;2025-04-07;CLI-061;Smartwatch Fit;Esportes;4;599,0;Salvador;concluido;2396,0;2025-04
+PED-0143;2025-04-07;CLI-044;Mouse Sem Fio;Eletrônicos;1;149,9;São Paulo;concluido;149,9;2025-04
+PED-0087;2025-04-08;CLI-062;Fone Bluetooth;Eletrônicos;1;279,0;São Paulo;concluido;279,0;2025-04
+PED-0009;2025-04-09;CLI-041;Livro IA Aplicada;Livros;4;94,5;Porto Alegre;pendente;378,0;2025-04
+PED-0089;2025-04-11;CLI-049;Luminária LED;Casa;4;129,9;Recife;concluido;519,6;2025-04
+PED-0104;2025-04-12;CLI-016;Tênis Corrida;Esportes;1;359,9;Salvador;concluido;359,9;2025-04
+PED-0149;2025-04-12;CLI-029;Tênis Corrida;Esportes;2;359,9;Belo Horizonte;concluido;719,8;2025-04
+PED-0118;2025-04-14;CLI-059;Cafeteira Elétrica;Casa;3;249,5;Belo Horizonte;concluido;748,5;2025-04
+PED-0107;2025-04-15;CLI-018;Air Fryer 5L;Casa;1;499,0;Recife;pendente;499,0;2025-04
+PED-0107;2025-04-15;CLI-018;Smartwatch Fit;Esportes;2;599,0;Recife;pendente;1198,0;2025-04
+PED-0168;2025-04-17;CLI-024;Cafeteira Elétrica;Casa;4;249,5;Curitiba;concluido;998,0;2025-04
+PED-0043;2025-04-18;CLI-039;Garrafa Térmica;Casa;4;89,9;Rio de Janeiro;concluido;359,6;2025-04
+PED-0053;2025-04-18;CLI-050;Luminária LED;Casa;4;129,9;Curitiba;pendente;519,6;2025-04
+PED-0067;2025-04-18;CLI-048;Tênis Corrida;Esportes;4;359,9;Belo Horizonte;pendente;1439,6;2025-04
+PED-0012;2025-04-20;CLI-050;Garrafa Térmica;Casa;3;89,9;Curitiba;concluido;269,7;2025-04
+PED-0012;2025-04-20;CLI-050;Notebook Pro 14;Eletrônicos;1;4899,9;Curitiba;concluido;4899,9;2025-04
+PED-0046;2025-04-20;CLI-032;Mesa Escritório;Móveis;4;849,9;São Paulo;concluido;3399,6;2025-04
+PED-0126;2025-04-20;CLI-055;Mouse Sem Fio;Eletrônicos;4;149,9;Rio de Janeiro;concluido;599,6;2025-04
+PED-0126;2025-04-20;CLI-055;Cadeira Ergonômica;Móveis;4;1299,0;Rio de Janeiro;concluido;5196,0;2025-04
+PED-0145;2025-04-20;CLI-031;Luminária LED;Casa;3;129,9;Recife;pendente;389,7;2025-04
+PED-0050;2025-04-21;CLI-067;Luminária LED;Casa;3;129,9;Curitiba;concluido;389,7;2025-04
+PED-0178;2025-04-21;CLI-004;Mochila Viagem;Esportes;3;219,0;Salvador;concluido;657,0;2025-04
+PED-0039;2025-04-22;CLI-066;Livro Python Dados;Livros;3;79,9;Curitiba;concluido;239,7;2025-04
+PED-0039;2025-04-22;CLI-066;Mouse Sem Fio;Eletrônicos;3;149,9;Curitiba;concluido;449,7;2025-04
+PED-0115;2025-04-22;CLI-052;Teclado Mecânico;Eletrônicos;3;389,5;Recife;concluido;1168,5;2025-04
+PED-0066;2025-04-26;CLI-063;Luminária LED;Casa;3;129,9;Rio de Janeiro;concluido;389,7;2025-04
+PED-0137;2025-04-26;CLI-006;Fone Bluetooth;Eletrônicos;1;279,0;Rio de Janeiro;concluido;279,0;2025-04
+PED-0172;2025-04-26;CLI-048;Teclado Mecânico;Eletrônicos;4;389,5;São Paulo;cancelado;1558,0;2025-04
+PED-0172;2025-04-26;CLI-048;Fone Bluetooth;Eletrônicos;4;279,0;São Paulo;cancelado;1116,0;2025-04
+PED-0049;2025-04-27;CLI-065;Livro IA Aplicada;Livros;3;94,5;Curitiba;concluido;283,5;2025-04
+PED-0049;2025-04-27;CLI-065;Luminária LED;Casa;3;129,9;Curitiba;concluido;389,7;2025-04
+PED-0002;2025-05-01;CLI-065;Smartwatch Fit;Esportes;2;599,0;Recife;cancelado;1198,0;2025-05
+PED-0059;2025-05-01;CLI-014;Mochila Viagem;Esportes;2;219,0;Porto Alegre;cancelado;438,0;2025-05
+PED-0059;2025-05-01;CLI-014;Mesa Escritório;Móveis;2;849,9;Porto Alegre;cancelado;1699,8;2025-05
+PED-0034;2025-05-02;CLI-020;Fone Bluetooth;Eletrônicos;1;279,0;Porto Alegre;cancelado;279,0;2025-05
+PED-0114;2025-05-02;CLI-029;Notebook Pro 14;Eletrônicos;1;4899,9;Salvador;cancelado;4899,9;2025-05
+PED-0173;2025-05-03;CLI-053;Livro Python Dados;Livros;3;79,9;Belo Horizonte;cancelado;239,7;2025-05
+PED-0167;2025-05-05;CLI-010;Luminária LED;Casa;1;129,9;Belo Horizonte;concluido;129,9;2025-05
+PED-0058;2025-05-07;CLI-015;Mouse Sem Fio;Eletrônicos;2;149,9;Rio de Janeiro;pendente;299,8;2025-05
+PED-0069;2025-05-10;CLI-068;Cadeira Ergonômica;Móveis;3;1299,0;Rio de Janeiro;concluido;3897,0;2025-05
+PED-0071;2025-05-10;CLI-002;Monitor 27 4K;Eletrônicos;3;1899,0;Curitiba;concluido;5697,0;2025-05
+PED-0102;2025-05-12;CLI-017;Livro IA Aplicada;Livros;3;94,5;Rio de Janeiro;concluido;283,5;2025-05
+PED-0155;2025-05-12;CLI-011;Notebook Pro 14;Eletrônicos;4;4899,9;Curitiba;cancelado;19599,6;2025-05
+PED-0144;2025-05-13;CLI-017;Cadeira Ergonômica;Móveis;4;1299,0;São Paulo;pendente;5196,0;2025-05
+PED-0144;2025-05-13;CLI-017;Tênis Corrida;Esportes;3;359,9;São Paulo;pendente;1079,7;2025-05
+PED-0164;2025-05-14;CLI-046;Mochila Viagem;Esportes;3;219,0;Florianópolis;concluido;657,0;2025-05
+PED-0022;2025-05-15;CLI-025;Teclado Mecânico;Eletrônicos;4;389,5;São Paulo;concluido;1558,0;2025-05
+PED-0011;2025-05-16;CLI-018;Cadeira Ergonômica;Móveis;4;1299,0;São Paulo;concluido;5196,0;2025-05
+PED-0032;2025-05-16;CLI-034;Cafeteira Elétrica;Casa;1;249,5;São Paulo;concluido;249,5;2025-05
+PED-0044;2025-05-16;CLI-028;Teclado Mecânico;Eletrônicos;3;389,5;Florianópolis;pendente;1168,5;2025-05
+PED-0079;2025-05-18;CLI-035;Smartwatch Fit;Esportes;3;599,0;São Paulo;cancelado;1797,0;2025-05
+PED-0129;2025-05-18;CLI-030;Monitor 27 4K;Eletrônicos;4;1899,0;Florianópolis;concluido;7596,0;2025-05
+PED-0027;2025-05-20;CLI-032;Garrafa Térmica;Casa;3;89,9;São Paulo;concluido;269,7;2025-05
+PED-0125;2025-05-20;CLI-042;Monitor 27 4K;Eletrônicos;1;1899,0;São Paulo;concluido;1899,0;2025-05
+PED-0109;2025-05-21;CLI-048;Mouse Sem Fio;Eletrônicos;4;149,9;Belo Horizonte;concluido;599,6;2025-05
+PED-0176;2025-05-21;CLI-012;Garrafa Térmica;Casa;1;89,9;Porto Alegre;concluido;89,9;2025-05
+PED-0095;2025-05-22;CLI-053;Mochila Viagem;Esportes;2;219,0;São Paulo;concluido;438,0;2025-05
+PED-0157;2025-05-24;CLI-014;Garrafa Térmica;Casa;2;89,9;São Paulo;concluido;179,8;2025-05
+PED-0030;2025-05-26;CLI-039;Livro Python Dados;Livros;2;79,9;São Paulo;cancelado;159,8;2025-05
+PED-0030;2025-05-26;CLI-039;Air Fryer 5L;Casa;1;499,0;São Paulo;cancelado;499,0;2025-05
+PED-0083;2025-05-27;CLI-052;Monitor 27 4K;Eletrônicos;2;1899,0;Salvador;cancelado;3798,0;2025-05
+PED-0134;2025-06-03;CLI-020;Livro Python Dados;Livros;3;79,9;Florianópolis;cancelado;239,7;2025-06
+PED-0138;2025-06-03;CLI-044;Livro Python Dados;Livros;4;79,9;São Paulo;concluido;319,6;2025-06
+PED-0120;2025-06-04;CLI-043;Monitor 27 4K;Eletrônicos;3;1899,0;Salvador;pendente;5697,0;2025-06
+PED-0154;2025-06-05;CLI-031;Smartwatch Fit;Esportes;2;599,0;São Paulo;cancelado;1198,0;2025-06
+PED-0075;2025-06-07;CLI-027;Teclado Mecânico;Eletrônicos;2;389,5;São Paulo;concluido;779,0;2025-06
+PED-0007;2025-06-09;CLI-027;Cadeira Ergonômica;Móveis;2;1299,0;Salvador;cancelado;2598,0;2025-06
+PED-0033;2025-06-09;CLI-017;Notebook Pro 14;Eletrônicos;1;4899,9;Curitiba;cancelado;4899,9;2025-06
+PED-0017;2025-06-10;CLI-026;Livro Python Dados;Livros;1;79,9;Salvador;cancelado;79,9;2025-06
+PED-0170;2025-06-12;CLI-041;Air Fryer 5L;Casa;2;499,0;Curitiba;cancelado;998,0;2025-06
+PED-0156;2025-06-13;CLI-006;Teclado Mecânico;Eletrônicos;3;389,5;Rio de Janeiro;pendente;1168,5;2025-06
+PED-0106;2025-06-14;CLI-039;Livro IA Aplicada;Livros;1;94,5;São Paulo;concluido;94,5;2025-06
+PED-0084;2025-06-15;CLI-064;Air Fryer 5L;Casa;4;499,0;Rio de Janeiro;concluido;1996,0;2025-06
+PED-0161;2025-06-15;CLI-052;Tênis Corrida;Esportes;3;359,9;Belo Horizonte;concluido;1079,7;2025-06
+PED-0161;2025-06-15;CLI-052;Livro IA Aplicada;Livros;4;94,5;Belo Horizonte;concluido;378,0;2025-06
+PED-0158;2025-06-16;CLI-060;Livro Python Dados;Livros;1;79,9;Florianópolis;concluido;79,9;2025-06
+PED-0169;2025-06-16;CLI-037;Livro Python Dados;Livros;1;79,9;São Paulo;concluido;79,9;2025-06
+PED-0014;2025-06-17;CLI-039;Notebook Pro 14;Eletrônicos;3;4899,9;São Paulo;concluido;14699,7;2025-06
+PED-0014;2025-06-17;CLI-039;Air Fryer 5L;Casa;1;499,0;São Paulo;concluido;499,0;2025-06
+PED-0031;2025-06-18;CLI-014;Garrafa Térmica;Casa;2;89,9;Rio de Janeiro;cancelado;179,8;2025-06
+PED-0060;2025-06-20;CLI-039;Tênis Corrida;Esportes;4;359,9;Florianópolis;cancelado;1439,6;2025-06
+PED-0060;2025-06-20;CLI-039;Cafeteira Elétrica;Casa;1;249,5;Florianópolis;cancelado;249,5;2025-06
+PED-0076;2025-06-20;CLI-058;Air Fryer 5L;Casa;4;499,0;São Paulo;concluido;1996,0;2025-06
+PED-0021;2025-06-21;CLI-007;Garrafa Térmica;Casa;1;89,9;São Paulo;concluido;89,9;2025-06
+PED-0110;2025-06-21;CLI-028;Teclado Mecânico;Eletrônicos;2;389,5;São Paulo;concluido;779,0;2025-06
+PED-0110;2025-06-21;CLI-028;Luminária LED;Casa;2;129,9;São Paulo;concluido;259,8;2025-06
+PED-0093;2025-06-22;CLI-031;Mouse Sem Fio;Eletrônicos;1;149,9;Rio de Janeiro;pendente;149,9;2025-06
+PED-0123;2025-06-25;CLI-035;Fone Bluetooth;Eletrônicos;4;279,0;Belo Horizonte;concluido;1116,0;2025-06
+PED-0090;2025-06-26;CLI-061;Luminária LED;Casa;3;129,9;Salvador;pendente;389,7;2025-06
+PED-0090;2025-06-26;CLI-061;Fone Bluetooth;Eletrônicos;1;279,0;Salvador;pendente;279,0;2025-06
+PED-0151;2025-06-27;CLI-061;Notebook Pro 14;Eletrônicos;1;4899,9;Recife;concluido;4899,9;2025-06
+PED-0180;2025-06-28;CLI-041;Cadeira Ergonômica;Móveis;3;1299,0;Belo Horizonte;concluido;3897,0;2025-06
+PED-0180;2025-06-28;CLI-041;Mouse Sem Fio;Eletrônicos;2;149,9;Belo Horizonte;concluido;299,8;2025-06

@@ -1,0 +1,236 @@
+pedido_id,data,cliente_id,produto,categoria,quantidade,preco_unitario,cidade,status
+PED-0137,2025-04-26,CLI-006,Fone Bluetooth,Eletrônicos,1,279.00,Rio de Janeiro,concluido
+PED-0042,2025-03-13,CLI-053,Mochila Viagem,Esportes,2,219.00,Curitiba, concluido 
+PED-0114,2025-05-02,CLI-029,Notebook Pro 14,Eletrônicos,1,4899.90,Salvador,cancelado
+PED-0081,2025-03-06,CLI-057,Teclado Mecânico,Eletrônicos,3,389.50,Belo Horizonte, cancelada 
+PED-0152,2025-02-18,CLI-028,Air Fryer 5L,Casa,2,499.00,Porto Alegre,cancelado
+PED-0163,2025-03-15,CLI-038,Tênis Corrida,Esportes,4,"R$ 359,90",Belo Horizonte, concluido 
+PED-0001,24/01/2025,CLI-015,Teclado Mecânico,Eletrônicos,4,"R$ 389,50",Rio de Janeiro, concluido 
+PED-0051,05/02/2025,CLI-011,Teclado Mecânico,Eletrônicos,4,389.50,Recife, concluido 
+PED-0148,10/01/2025,CLI-067,Fone Bluetooth,Eletrônicos,4,"R$ 279,00",São Paulo,Entregue
+PED-0023,2025-01-21,CLI-013,Teclado Mecânico,Eletrônicos,2,389.50,São Paulo,Concluído
+PED-0176,21/05/2025,CLI-012,Garrafa Térmica,Casa,1,89.90,Porto Alegre, concluido 
+PED-0145,20/04/2025,CLI-031,Luminária LED,Casa,3,129.90,Recife,Pendente
+PED-0101,2025-03-26,CLI-006,Livro Python Dados,Livros,4,"R$ 79,90",Porto Alegre,concluido
+PED-0180,2025-06-28,CLI-041,Cadeira Ergonômica,Móveis,3,1299.00,Belo Horizonte, concluido 
+PED-0045,2025-01-27,CLI-043,Mesa Escritório,Móveis,2,"R$ 849,90",Rio de Janeiro, cancelada 
+PED-0179,2025-02-15,CLI-008,Fone Bluetooth,Eletrônicos,3,279.00,Curitiba,pago
+PED-0029,18/01/2025,CLI-013,Livro Python Dados,Livros,2,79.90,Rio de Janeiro, concluido 
+PED-0080,2025-01-08,CLI-004,Cafeteira Elétrica,Casa,1,249.50,Porto Alegre,CANCELADO
+PED-0127,2025-01-08,CLI-040,Air Fryer 5L,Casa,2,499.00,Porto Alegre,concluido
+PED-0007,2025-06-09,CLI-027,Cadeira Ergonômica,Móveis,2,"R$ 1.299,00",Salvador, cancelada 
+PED-0047,2025-02-21,CLI-032,Smartwatch Fit,Esportes,2,599.00,Florianópolis,Pendente
+PED-0113,2025-01-05,CLI-034,Luminária LED,Casa,1,129.90,Curitiba,Concluído
+PED-0151,27/06/2025,CLI-061,Notebook Pro 14,Eletrônicos,1,"R$ 4.899,90",Recife,concluido
+PED-0033,09/06/2025,CLI-017,Notebook Pro 14,Eletrônicos,1,"R$ 4.899,90",Curitiba,cancelado
+PED-0069,2025-05-10,CLI-068,Cadeira Ergonômica,Móveis,3,"R$ 1.299,00",Rio de Janeiro,Entregue
+PED-0001,24/01/2025,CLI-015,Air Fryer 5L,Casa,1,"R$ 499,00",Rio de Janeiro, concluido 
+PED-0157,2025-05-24,CLI-014,Garrafa Térmica,Casa,2,89.90,São Paulo,concluido
+PED-0149,2025-04-12,CLI-029,Tênis Corrida,Esportes,2,359.90,Belo Horizonte,concluido
+PED-0126,2025-04-20,CLI-055,Mouse Sem Fio,Eletrônicos,4,"R$ 149,90",Rio de Janeiro,pago
+PED-0085,2025-01-01,CLI-063,Cadeira Ergonômica,Móveis,3,1299.00,Porto Alegre,Pendente
+PED-0054,2025-04-01,CLI-056,Cadeira Ergonômica,Móveis,4,1299.00,Salvador, cancelada 
+PED-0164,14/05/2025,CLI-046,Mochila Viagem,Esportes,3,219.00,Florianópolis,concluido
+PED-0021,2025-06-21,CLI-007,Garrafa Térmica,Casa,1,"R$ 89,90",São Paulo,concluido
+PED-0160,2025-03-12,CLI-025,Mouse Sem Fio,Eletrônicos,3,149.90,São Paulo, cancelada 
+PED-0144,13/05/2025,CLI-017,Cadeira Ergonômica,Móveis,4,"R$ 1.299,00",São Paulo,pendente
+PED-0086,2025-01-08,CLI-053,Luminária LED,Casa,3,129.90,São Paulo,concluido
+PED-0059,2025-05-01,CLI-014,Mochila Viagem,Esportes,2,"R$ 219,00",Porto Alegre, cancelada 
+PED-0054,2025-04-01,CLI-056,Smartwatch Fit,Esportes,1,599.00,Salvador, cancelada 
+PED-0053,2025-04-18,CLI-050,Luminária LED,Casa,4,"R$ 129,90",Curitiba,Pendente
+PED-0173,03/05/2025,CLI-053,Livro Python Dados,Livros,3,"R$ 79,90",Belo Horizonte, cancelada 
+PED-0082,2025-03-14,CLI-021,Luminária LED,Casa,3,"R$ 129,90",Rio de Janeiro, cancelada 
+PED-0016,2025-02-22,CLI-017,Smartwatch Fit,Esportes,2,599.00,Curitiba, concluido 
+PED-0120,2025-06-04,CLI-043,Monitor 27 4K,Eletrônicos,3,1899.00,Salvador,Pendente
+PED-0139,2025-03-12,CLI-021,Monitor 27 4K,Eletrônicos,3,"R$ 1.899,00",Belo Horizonte,concluido
+PED-0123,2025-06-25,CLI-035,Fone Bluetooth,Eletrônicos,4,"R$ 279,00",Belo Horizonte,concluido
+PED-0037,2025-03-06,CLI-032,Mouse Sem Fio,Eletrônicos,4,149.90,São Paulo,concluido
+PED-0156,2025-06-13,CLI-006,Teclado Mecânico,Eletrônicos,3,"R$ 389,50",Rio de Janeiro,pendente
+PED-0089,2025-04-11,CLI-049,Luminária LED,Casa,4,"R$ 129,90",Recife,pago
+PED-0135,15/02/2025,CLI-041,Cafeteira Elétrica,Casa,1,249.50,Curitiba, cancelada 
+PED-0057,21/02/2025,CLI-045,Mouse Sem Fio,Eletrônicos,2,"R$ 149,90",Salvador,concluido
+PED-0013,2025-01-10,CLI-044,Cafeteira Elétrica,Casa,2,249.50,Curitiba,concluido
+PED-0154,05/06/2025,CLI-031,Smartwatch Fit,Esportes,2,599.00,São Paulo,CANCELADO
+PED-0126,2025-04-20,CLI-055,Cadeira Ergonômica,Móveis,4,1299.00,Rio de Janeiro,pago
+PED-0092,2025-03-20,CLI-034,Mochila Viagem,Esportes,4,219.00,Salvador,Concluído
+PED-0013,2025-01-10,CLI-044,Livro IA Aplicada,Livros,1,94.50,Curitiba,concluido
+PED-0035,2025-03-07,CLI-006,Smartwatch Fit,Esportes,2,599.00,Salvador,Concluído
+PED-0040,2025-03-24,CLI-056,Mouse Sem Fio,Eletrônicos,2,149.90,Belo Horizonte,CANCELADO
+PED-0153,2025-02-14,CLI-007,Livro IA Aplicada,Livros,1,94.50,Porto Alegre,concluido
+PED-0049,2025-04-27,CLI-065,Livro IA Aplicada,Livros,3,94.50,Curitiba, concluido 
+PED-0037,2025-03-06,CLI-032,Livro IA Aplicada,Livros,2,94.50,São Paulo,concluido
+PED-0158,2025-06-16,CLI-060,Livro Python Dados,Livros,1,79.90,Florianópolis, concluido 
+PED-0136,2025-03-15,CLI-010,Garrafa Térmica,Casa,4,89.90,São Paulo,concluido
+PED-0075,07/06/2025,CLI-027,Teclado Mecânico,Eletrônicos,2,"R$ 389,50",São Paulo, concluido 
+PED-0036,2025-02-26,CLI-031,Garrafa Térmica,Casa,4,89.90,Belo Horizonte,concluido
+PED-0034,2025-05-02,CLI-020,Fone Bluetooth,Eletrônicos,1,279.00,Porto Alegre,cancelado
+PED-0046,2025-04-20,CLI-032,Mesa Escritório,Móveis,4,849.90,São Paulo,concluido
+PED-0018,2025-03-01,CLI-009,Teclado Mecânico,Eletrônicos,1,"R$ 389,50",Rio de Janeiro,CANCELADO
+PED-0178,2025-04-21,CLI-004,Mochila Viagem,Esportes,3,219.00,Salvador,Entregue
+PED-0074,2025-03-28,CLI-057,Monitor 27 4K,Eletrônicos,1,1899.00,Belo Horizonte,Entregue
+PED-0144,13/05/2025,CLI-017,Tênis Corrida,Esportes,3,359.90,São Paulo,pendente
+PED-0116,2025-02-09,CLI-009,Mochila Viagem,Esportes,3,219.00,Porto Alegre,cancelado
+PED-0105,2025-01-20,CLI-061,Luminária LED,Casa,1,129.90,Curitiba,concluido
+PED-0129,2025-05-18,CLI-030,Monitor 27 4K,Eletrônicos,4,"R$ 1.899,00",Florianópolis,concluido
+PED-0105,2025-01-20,CLI-061,Garrafa Térmica,Casa,4,89.90,Curitiba,concluido
+PED-0052,02/04/2025,CLI-060,Notebook Pro 14,Eletrônicos,4,4899.90,Belo Horizonte,concluido
+PED-0014,2025-06-17,CLI-039,Notebook Pro 14,Eletrônicos,3,4899.90,São Paulo,concluido
+PED-0006,28/01/2025,CLI-038,Tênis Corrida,Esportes,2,359.90,São Paulo,concluido
+PED-0086,2025-01-08,CLI-053,Fone Bluetooth,Eletrônicos,3,279.00,São Paulo,concluido
+PED-0165,2025-01-05,CLI-021,Fone Bluetooth,Eletrônicos,1,"R$ 279,00",Salvador,Pendente
+PED-0050,21/04/2025,CLI-067,Luminária LED,Casa,3,129.90,Curitiba,Concluído
+PED-0062,2025-02-24,CLI-056,Livro IA Aplicada,Livros,4,94.50,Salvador,Entregue
+PED-0022,15/05/2025,CLI-025,Teclado Mecânico,Eletrônicos,4,389.50,São Paulo,Entregue
+PED-0040,2025-03-24,CLI-056,Mesa Escritório,Móveis,4,"R$ 849,90",Belo Horizonte,CANCELADO
+PED-0015,02/02/2025,CLI-040,Livro IA Aplicada,Livros,1,94.50,Porto Alegre,Concluído
+PED-0093,2025-06-22,CLI-031,Mouse Sem Fio,Eletrônicos,1,149.90,Rio de Janeiro,pendente
+PED-0170,2025-06-12,CLI-041,Air Fryer 5L,Casa,2,499.00,Curitiba,cancelado
+PED-0044,2025-05-16,CLI-028,Teclado Mecânico,Eletrônicos,3,389.50,Florianópolis,pendente
+PED-0146,2025-02-12,CLI-061,Air Fryer 5L,Casa,4,499.00,Porto Alegre,concluido
+PED-0125,20/05/2025,CLI-042,Monitor 27 4K,Eletrônicos,1,1899.00,São Paulo, concluido 
+PED-0138,2025-06-03,CLI-044,Livro Python Dados,Livros,4,79.90,São Paulo,concluido
+PED-0068,2025-02-04,CLI-033,Cadeira Ergonômica,Móveis,2,1299.00,Belo Horizonte,Concluído
+PED-0180,2025-06-28,CLI-041,Mouse Sem Fio,Eletrônicos,2,149.90,Belo Horizonte, concluido 
+PED-0102,2025-05-12,CLI-017,Livro IA Aplicada,Livros,3,94.50,Rio de Janeiro, concluido 
+PED-0025,2025-02-02,CLI-038,Monitor 27 4K,Eletrônicos,4,1899.00,Curitiba,concluido
+PED-0066,26/04/2025,CLI-063,Luminária LED,Casa,3,129.90,Rio de Janeiro,pago
+PED-0133,2025-03-24,CLI-045,Fone Bluetooth,Eletrônicos,3,"R$ 279,00",Salvador, concluido 
+PED-0172,2025-04-26,CLI-048,Teclado Mecânico,Eletrônicos,4,389.50,São Paulo,CANCELADO
+PED-0060,2025-06-20,CLI-039,Tênis Corrida,Esportes,4,359.90,Florianópolis,CANCELADO
+PED-0080,2025-01-08,CLI-004,Air Fryer 5L,Casa,2,499.00,Porto Alegre,CANCELADO
+PED-0109,2025-05-21,CLI-048,Mouse Sem Fio,Eletrônicos,4,"R$ 149,90",Belo Horizonte,Entregue
+PED-0143,07/04/2025,CLI-044,Mouse Sem Fio,Eletrônicos,1,149.90,São Paulo, concluido 
+PED-0017,2025-06-10,CLI-026,Livro Python Dados,Livros,1,"R$ 79,90",Salvador, cancelada 
+PED-0159,2025-02-02,CLI-006,Livro IA Aplicada,Livros,3,"R$ 94,50",Rio de Janeiro,cancelado
+PED-0082,2025-03-14,CLI-021,Monitor 27 4K,Eletrônicos,1,1899.00,Rio de Janeiro, cancelada 
+PED-0005,18/01/2025,CLI-049,Air Fryer 5L,Casa,1,499.00,Salvador,CANCELADO
+PED-0167,2025-05-05,CLI-010,Luminária LED,Casa,1,"R$ 129,90",Belo Horizonte,concluido
+PED-0024,13/02/2025,CLI-008,Livro Python Dados,Livros,4,79.90,Belo Horizonte,Entregue
+PED-0134,03/06/2025,CLI-020,Livro Python Dados,Livros,3,79.90,Florianópolis, cancelada 
+PED-0092,2025-03-20,CLI-034,Cadeira Ergonômica,Móveis,1,1299.00,Salvador,Concluído
+PED-0077,2025-03-26,CLI-030,Mesa Escritório,Móveis,1,849.90,Porto Alegre, cancelada 
+PED-0147,27/02/2025,CLI-054,Monitor 27 4K,Eletrônicos,4,1899.00,Porto Alegre, concluido 
+PED-0130,2025-03-19,CLI-010,Air Fryer 5L,Casa,1,499.00,Belo Horizonte,pendente
+PED-0026,28/01/2025,CLI-066,Luminária LED,Casa,4,"R$ 129,90",Porto Alegre,Concluído
+PED-0047,2025-02-21,CLI-032,Mouse Sem Fio,Eletrônicos,4,"R$ 149,90",Florianópolis,Pendente
+PED-0171,17/03/2025,CLI-023,Livro IA Aplicada,Livros,1,94.50,Rio de Janeiro,Pendente
+PED-0003,2025-01-25,CLI-036,Fone Bluetooth,Eletrônicos,2,279.00,Recife,concluido
+PED-0172,2025-04-26,CLI-048,Fone Bluetooth,Eletrônicos,4,279.00,São Paulo,CANCELADO
+PED-0067,2025-04-18,CLI-048,Tênis Corrida,Esportes,4,359.90,Belo Horizonte,pendente
+PED-0084,2025-06-15,CLI-064,Air Fryer 5L,Casa,4,499.00,Rio de Janeiro,Entregue
+PED-0136,2025-03-15,CLI-010,Teclado Mecânico,Eletrônicos,1,389.50,São Paulo,concluido
+PED-0131,2025-02-26,CLI-042,Teclado Mecânico,Eletrônicos,1,"R$ 389,50",Curitiba,pendente
+PED-0078,02/01/2025,CLI-019,Air Fryer 5L,Casa,1,499.00,Rio de Janeiro,CANCELADO
+PED-0030,2025-05-26,CLI-039,Livro Python Dados,Livros,2,79.90,São Paulo, cancelada 
+PED-0033,09/06/2025,CLI-017,Notebook Pro 14,Eletrônicos,1,"R$ 4.899,90",Curitiba,cancelado
+PED-0041,14/03/2025,CLI-026,Mouse Sem Fio,Eletrônicos,3,149.90,Salvador,concluido
+PED-0012,2025-04-20,CLI-050,Garrafa Térmica,Casa,3,89.90,Curitiba,Entregue
+PED-0103,2025-01-15,CLI-044,Mochila Viagem,Esportes,3,"R$ 219,00",São Paulo,Pendente
+PED-0063,28/03/2025,CLI-035,Mochila Viagem,Esportes,4,219.00,São Paulo,Entregue
+PED-0072,27/01/2025,CLI-062,Monitor 27 4K,Eletrônicos,2,"R$ 1.899,00",Curitiba,Concluído
+PED-0004,2025-01-03,CLI-044,Monitor 27 4K,Eletrônicos,4,1899.00,Belo Horizonte,concluido
+PED-0110,2025-06-21,CLI-028,Teclado Mecânico,Eletrônicos,2,389.50,São Paulo,concluido
+PED-0103,2025-01-15,CLI-044,Smartwatch Fit,Esportes,4,"R$ 599,00",São Paulo,Pendente
+PED-0094,2025-01-02,CLI-039,Smartwatch Fit,Esportes,2,"R$ 599,00",São Paulo,Entregue
+PED-0117,2025-01-26,CLI-056,Livro IA Aplicada,Livros,4,94.50,Salvador, cancelada 
+PED-0131,2025-02-26,CLI-042,Mesa Escritório,Móveis,4,849.90,Curitiba,pendente
+PED-0122,25/01/2025,CLI-048,Notebook Pro 14,Eletrônicos,3,"R$ 4.899,90",Rio de Janeiro,Pendente
+PED-0058,2025-05-07,CLI-015,Mouse Sem Fio,Eletrônicos,2,149.90,Rio de Janeiro,Pendente
+PED-0124,2025-01-24,CLI-004,Cadeira Ergonômica,Móveis,3,1299.00,Belo Horizonte,concluido
+PED-0032,16/05/2025,CLI-034,Cafeteira Elétrica,Casa,1,"R$ 249,50",São Paulo,Concluído
+PED-0061,2025-01-28,CLI-044,Tênis Corrida,Esportes,4,359.90,Curitiba,Concluído
+PED-0175,2025-03-17,CLI-029,Cafeteira Elétrica,Casa,2,249.50,São Paulo,Entregue
+PED-0112,2025-01-22,CLI-023,Luminária LED,Casa,3,"R$ 129,90",São Paulo,concluido
+PED-0168,2025-04-17,CLI-024,Cafeteira Elétrica,Casa,4,"R$ 249,50",Curitiba,Concluído
+PED-0030,2025-05-26,CLI-039,Air Fryer 5L,Casa,1,499.00,São Paulo, cancelada 
+PED-0088,2025-03-26,CLI-054,Livro IA Aplicada,Livros,2,94.50,São Paulo,Entregue
+PED-0101,2025-03-26,CLI-006,Teclado Mecânico,Eletrônicos,3,389.50,Porto Alegre,concluido
+PED-0091,2025-01-17,CLI-057,Fone Bluetooth,Eletrônicos,1,279.00,São Paulo,pendente
+PED-0064,2025-03-06,CLI-064,Cafeteira Elétrica,Casa,3,249.50,Belo Horizonte,Pendente
+PED-0028,2025-02-09,CLI-041,Garrafa Térmica,Casa,1,"R$ 89,90",Salvador, cancelada 
+PED-0008,2025-03-21,CLI-049,Monitor 27 4K,Eletrônicos,2,1899.00,Rio de Janeiro, cancelada 
+PED-0140,2025-03-09,CLI-050,Garrafa Térmica,Casa,2,89.90,Salvador,CANCELADO
+PED-0009,09/04/2025,CLI-041,Livro IA Aplicada,Livros,4,94.50,Porto Alegre,pendente
+PED-0097,2025-01-15,CLI-021,Smartwatch Fit,Esportes,3,599.00,Porto Alegre,Entregue
+PED-0139,2025-03-12,CLI-021,Mochila Viagem,Esportes,1,219.00,Belo Horizonte,concluido
+PED-0099,2025-01-27,CLI-038,Monitor 27 4K,Eletrônicos,4,1899.00,Rio de Janeiro,concluido
+PED-0117,2025-01-26,CLI-056,Mesa Escritório,Móveis,4,849.90,Salvador, cancelada 
+PED-0039,2025-04-22,CLI-066,Livro Python Dados,Livros,3,"R$ 79,90",Curitiba,concluido
+PED-0099,2025-01-27,CLI-038,Monitor 27 4K,Eletrônicos,4,1899.00,Rio de Janeiro,concluido
+PED-0140,2025-03-09,CLI-050,Monitor 27 4K,Eletrônicos,3,1899.00,Salvador,CANCELADO
+PED-0107,2025-04-15,CLI-018,Air Fryer 5L,Casa,1,499.00,Recife,pendente
+PED-0065,03/02/2025,CLI-067,Luminária LED,Casa,4,129.90,Belo Horizonte,concluido
+PED-0073,08/01/2025,CLI-039,Luminária LED,Casa,4,129.90,Florianópolis,concluido
+PED-0161,2025-06-15,CLI-052,Tênis Corrida,Esportes,3,359.90,Belo Horizonte,concluido
+PED-0080,2025-01-08,CLI-004,Air Fryer 5L,Casa,2,499.00,Porto Alegre,CANCELADO
+PED-0025,2025-02-02,CLI-038,Notebook Pro 14,Eletrônicos,2,"R$ 4.899,90",Curitiba,concluido
+PED-0024,13/02/2025,CLI-008,Fone Bluetooth,Eletrônicos,4,"R$ 279,00",Belo Horizonte,Entregue
+PED-0118,2025-04-14,CLI-059,Cafeteira Elétrica,Casa,3,249.50,Belo Horizonte,concluido
+PED-0121,2025-01-19,CLI-046,Mouse Sem Fio,Eletrônicos,3,149.90,São Paulo, cancelada 
+PED-0055,2025-01-21,CLI-004,Mochila Viagem,Esportes,3,"R$ 219,00",Curitiba, concluido 
+PED-0106,14/06/2025,CLI-039,Livro IA Aplicada,Livros,1,"R$ 94,50",São Paulo,concluido
+PED-0087,2025-04-08,CLI-062,Fone Bluetooth,Eletrônicos,1,279.00,São Paulo,concluido
+PED-0161,2025-06-15,CLI-052,Livro IA Aplicada,Livros,4,94.50,Belo Horizonte,concluido
+PED-0014,2025-06-17,CLI-039,Air Fryer 5L,Casa,1,499.00,São Paulo,concluido
+PED-0014,2025-06-17,CLI-039,Air Fryer 5L,Casa,1,499.00,São Paulo,concluido
+PED-0147,27/02/2025,CLI-054,Garrafa Térmica,Casa,1,89.90,Porto Alegre, concluido 
+PED-0107,2025-04-15,CLI-018,Smartwatch Fit,Esportes,2,599.00,Recife,pendente
+PED-0070,2025-03-02,CLI-017,Fone Bluetooth,Eletrônicos,4,"R$ 279,00",Curitiba,Entregue
+PED-0039,2025-04-22,CLI-066,Mouse Sem Fio,Eletrônicos,3,"R$ 149,90",Curitiba,concluido
+PED-0108,2025-03-02,CLI-053,Luminária LED,Casa,3,"R$ 129,90",Rio de Janeiro,concluido
+PED-0110,2025-06-21,CLI-028,Luminária LED,Casa,2,"R$ 129,90",São Paulo,concluido
+PED-0012,2025-04-20,CLI-050,Notebook Pro 14,Eletrônicos,1,4899.90,Curitiba,Entregue
+PED-0078,02/01/2025,CLI-019,Luminária LED,Casa,3,129.90,Rio de Janeiro,CANCELADO
+PED-0010,09/02/2025,CLI-059,Smartwatch Fit,Esportes,4,599.00,Recife,cancelado
+PED-0142,2025-01-21,CLI-068,Air Fryer 5L,Casa,2,499.00,Curitiba,concluido
+PED-0079,2025-05-18,CLI-035,Smartwatch Fit,Esportes,3,599.00,São Paulo,CANCELADO
+PED-0071,2025-05-10,CLI-002,Monitor 27 4K,Eletrônicos,3,1899.00,Curitiba,concluido
+PED-0052,02/04/2025,CLI-060,Smartwatch Fit,Esportes,3,599.00,Belo Horizonte,concluido
+PED-0027,20/05/2025,CLI-032,Garrafa Térmica,Casa,3,"R$ 89,90",São Paulo,concluido
+PED-0083,2025-05-27,CLI-052,Monitor 27 4K,Eletrônicos,2,1899.00,Salvador,cancelado
+PED-0023,2025-01-21,CLI-013,Luminária LED,Casa,4,129.90,São Paulo,Concluído
+PED-0002,2025-05-01,CLI-065,Smartwatch Fit,Esportes,2,599.00,Recife, cancelada 
+PED-0104,2025-04-12,CLI-016,Tênis Corrida,Esportes,1,359.90,Salvador,Entregue
+PED-0056,2025-03-25,CLI-042,Fone Bluetooth,Eletrônicos,1,279.00,Rio de Janeiro,Pendente
+PED-0090,2025-06-26,CLI-061,Luminária LED,Casa,3,129.90,Salvador,Pendente
+PED-0132,2025-03-24,CLI-051,Mouse Sem Fio,Eletrônicos,2,149.90,Belo Horizonte,Pendente
+PED-0128,11/03/2025,CLI-033,Fone Bluetooth,Eletrônicos,4,279.00,Curitiba,pendente
+PED-0115,22/04/2025,CLI-052,Teclado Mecânico,Eletrônicos,3,389.50,Recife,concluido
+PED-0095,2025-05-22,CLI-053,Mochila Viagem,Esportes,2,219.00,São Paulo, concluido 
+PED-0056,2025-03-25,CLI-042,Smartwatch Fit,Esportes,1,599.00,Rio de Janeiro,Pendente
+PED-0155,12/05/2025,CLI-011,Notebook Pro 14,Eletrônicos,4,4899.90,Curitiba,cancelado
+PED-0059,2025-05-01,CLI-014,Mochila Viagem,Esportes,2,"R$ 219,00",Porto Alegre, cancelada 
+PED-0068,2025-02-04,CLI-033,Mouse Sem Fio,Eletrônicos,3,149.90,Belo Horizonte,Concluído
+PED-0113,2025-01-05,CLI-034,Livro IA Aplicada,Livros,3,94.50,Curitiba,Concluído
+PED-0043,2025-04-18,CLI-039,Garrafa Térmica,Casa,4,89.90,Rio de Janeiro,Entregue
+PED-0048,15/01/2025,CLI-032,Garrafa Térmica,Casa,4,89.90,Curitiba, cancelada 
+PED-0088,2025-03-26,CLI-054,Smartwatch Fit,Esportes,4,599.00,São Paulo,Entregue
+PED-0098,2025-02-13,CLI-039,Tênis Corrida,Esportes,3,359.90,São Paulo,pago
+PED-0077,2025-03-26,CLI-030,Livro IA Aplicada,Livros,2,94.50,Porto Alegre, cancelada 
+PED-0019,2025-03-03,CLI-005,Fone Bluetooth,Eletrônicos,4,"R$ 279,00",Rio de Janeiro, cancelada 
+PED-0005,18/01/2025,CLI-049,Tênis Corrida,Esportes,2,359.90,Salvador,CANCELADO
+PED-0166,2025-03-13,CLI-047,Livro Python Dados,Livros,3,79.90,São Paulo,CANCELADO
+PED-0059,2025-05-01,CLI-014,Mesa Escritório,Móveis,2,"R$ 849,90",Porto Alegre, cancelada 
+PED-0169,16/06/2025,CLI-037,Livro Python Dados,Livros,1,79.90,São Paulo,Concluído
+PED-0090,2025-06-26,CLI-061,Fone Bluetooth,Eletrônicos,1,"R$ 279,00",Salvador,Pendente
+PED-0100,2025-02-20,CLI-037,Cafeteira Elétrica,Casa,2,249.50,Rio de Janeiro, cancelada 
+PED-0096,2025-02-15,CLI-019,Livro Python Dados,Livros,3,79.90,Curitiba,Entregue
+PED-0177,2025-01-02,CLI-004,Mesa Escritório,Móveis,4,849.90,Florianópolis,CANCELADO
+PED-0150,08/03/2025,CLI-011,Fone Bluetooth,Eletrônicos,2,"R$ 279,00",São Paulo,pendente
+PED-0038,2025-02-01,CLI-030,Teclado Mecânico,Eletrônicos,3,389.50,Belo Horizonte,concluido
+PED-0060,2025-06-20,CLI-039,Cafeteira Elétrica,Casa,1,249.50,Florianópolis,CANCELADO
+PED-0141,2025-02-20,CLI-051,Garrafa Térmica,Casa,2,89.90,São Paulo,Entregue
+PED-0111,25/03/2025,CLI-030,Fone Bluetooth,Eletrônicos,2,279.00,Porto Alegre,concluido
+PED-0063,28/03/2025,CLI-035,Luminária LED,Casa,4,129.90,São Paulo,Entregue
+PED-0162,2025-01-14,CLI-055,Mouse Sem Fio,Eletrônicos,1,149.90,São Paulo,cancelado
+PED-0031,18/06/2025,CLI-014,Garrafa Térmica,Casa,2,89.90,Rio de Janeiro,CANCELADO
+PED-0003,2025-01-25,CLI-036,Fone Bluetooth,Eletrônicos,2,279.00,Recife,concluido
+PED-0049,2025-04-27,CLI-065,Luminária LED,Casa,3,129.90,Curitiba, concluido 
+PED-0081,2025-03-06,CLI-057,Luminária LED,Casa,3,129.90,Belo Horizonte, cancelada 
+PED-0119,2025-01-03,CLI-061,Tênis Corrida,Esportes,2,359.90,São Paulo,concluido
+PED-0174,2025-02-14,CLI-024,Air Fryer 5L,Casa,2,"R$ 499,00",São Paulo,Concluído
+PED-0076,2025-06-20,CLI-058,Air Fryer 5L,Casa,4,"R$ 499,00",São Paulo,pago
+PED-0057,21/02/2025,CLI-045,Luminária LED,Casa,1,129.90,Salvador,concluido
+PED-0011,16/05/2025,CLI-018,Cadeira Ergonômica,Móveis,4,1299.00,São Paulo,Concluído
+PED-0020,07/04/2025,CLI-061,Smartwatch Fit,Esportes,4,599.00,Salvador,concluido
+PED-0029,18/01/2025,CLI-013,Teclado Mecânico,Eletrônicos,2,389.50,Rio de Janeiro, concluido 
